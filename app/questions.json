@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "What drew you toward project direction in architecture and design, and what does that path look like for you from here?",
+    "tip": "Frame it as a throughline, not a detour — connect the dots between where you started and where you're headed. Confidence, not apology.",
+    "category": "transition-story"
+  },
+  {
+    "id": 2,
+    "question": "Walk me through a project where your background outside a traditional design track actually gave you an edge.",
+    "tip": "Name the specific skill — budgeting, client psychology, systems thinking — and tie it directly to a design or build outcome.",
+    "category": "transition-story"
+  },
+  {
+    "id": 3,
+    "question": "What's the strength you rely on most when a project is under pressure — timeline slipping, budget tightening, client anxious?",
+    "tip": "Pick one strength and give a real moment it showed up. Specific beats general every time.",
+    "category": "strengths"
+  },
+  {
+    "id": 4,
+    "question": "If I asked your design team what you're best at, what would they say — and would you agree?",
+    "tip": "It's fine if your answer and theirs differ slightly. Self-awareness reads as strength, not weakness.",
+    "category": "strengths"
+  },
+  {
+    "id": 5,
+    "question": "Tell me about a time you had to bring architects, contractors, and clients into alignment when they each wanted something different.",
+    "tip": "Lead with how you listened before you directed. Alignment stories land better than authority stories.",
+    "category": "leadership"
+  },
+  {
+    "id": 6,
+    "question": "How do you lead a team member whose creative vision is clashing with the project's practical constraints?",
+    "tip": "Show that you protect both the idea and the deadline — that's the real skill of a project director.",
+    "category": "leadership"
+  },
+  {
+    "id": 7,
+    "question": "Tell me about a project that went sideways — over budget, behind schedule, or scrapped entirely. What happened?",
+    "tip": "Own the failure plainly, then pivot fast to what you changed in how you run projects since. That pivot is the actual answer.",
+    "category": "failure"
+  },
+  {
+    "id": 8,
+    "question": "Describe a moment a client rejected work you were proud of. How did you handle it?",
+    "tip": "Resist the urge to defend the work in the retelling. Show how you separated your ego from the outcome.",
+    "category": "failure"
+  },
+  {
+    "id": 9,
+    "question": "What is it about shaping physical spaces and the people who move through them that keeps you motivated?",
+    "tip": "Get concrete — a building, a room, a client's reaction. Abstract passion talk is forgettable; a specific image sticks.",
+    "category": "motivation"
+  },
+  {
+    "id": 10,
+    "question": "What kind of studio or firm culture brings out your best work as a director?",
+    "tip": "Be honest about what you need — structure, autonomy, collaboration — it signals you know how you actually work best.",
+    "category": "culture-fit"
+  }
+]
